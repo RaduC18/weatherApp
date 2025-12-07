@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/axios/dist/axios.min.js"></script>
+    <link rel="stylesheet" href="/style.css">
+    <script defer type="module" src="/index.js"></script>
+</head>
+
+<body>
+    <header>
+        <nav class="aaa">
+            <img src="/sun.svg" style="height: 60px;">
+            <h2>Weather Application</h2>
+            <ul>
+                <li><a href="/yourLocation">Your location</a></li>
+                <li><a href="/cities">Cities</a></li>
+                <li><a href="/map">Map</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div id="form">
+        <main id="cities">
+            <form action="/citiesForm" method="post">
+                <label for="city">City</label>
+                <input type="text" name="city" style="margin: 10px;" required>
+            </form>
+            <h2 id="cityCity">City:</h2>
+            <h2 id="descriptionCity">Description:</h2>
+            <h2 id="temperatureCity">Temperature:</h2>
+            <h2 id="feelsLikeCity">Feels like:</h2>
+        </main>
+    </div>
+
+
+</body>
+
+</html>

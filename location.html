@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/axios/dist/axios.min.js"></script>
+    <link rel="stylesheet" href="/style.css">
+    <script defer type="module" src="/index.js"></script>
+</head>
+
+<body>
+    <header>
+        <nav class="aaa">
+            <img src="/sun.svg" style="height: 60px;">
+            <h2>Weather Application</h2>
+            <ul>
+                <li><a href="/yourLocation">Your location</a></li>
+                <li><a href="/cities">Cities</a></li>
+                <li><a href="/map">Map</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main id="location">
+        <div id="location1">
+            <div style="border-bottom: 2px solid black;">
+                <h2 id="cityYourLocation">City:</h2>
+            </div>
+            <div style="border-bottom: 2px solid black;">
+                <h2 id="descriptionYourLocation">Description:</h2>
+            </div>
+            <div style="border-bottom: 2px solid black;">
+                <h2 id="temperatureYourLocation">Temperature:</h2>
+            </div>
+            <div>
+                <h2 style=" height: 25%;" id="feelsLikeYourLocation">Feels Like:</h2>
+            </div>
+        </div>
+
+    </main>
+
+</body>
+
+</html>
